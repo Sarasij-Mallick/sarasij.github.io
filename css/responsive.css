@@ -1,0 +1,1397 @@
+/* ==========================================================================
+   Responsive Stylesheet
+   Mobile-First Priority:
+     0. <= 767px (Unified Mobile Header & Three-Line Menu: 320px - 767px)
+     1. <= 425px (320px - 425px Mobile Phones)
+     2. 426px - 1199px (Small Desktop / Laptop)
+     3. 426px - 991px  (Tablet)
+     4. 426px - 767px  (Large Phone / Mobile Landscape)
+     5. 426px - 575px  (Medium Mobile Portrait)
+   ========================================================================== */
+
+/* 0. Unified Mobile Header & Three-Line Menu (320px - 767px, includes 425px) */
+@media (max-width: 767px) {
+  header {
+    position: sticky;
+    top: 0;
+    height: 64px;
+    min-height: 0;
+  }
+
+  .header_content {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    min-height: 0;
+    padding: 0;
+    gap: 12px;
+  }
+
+  .logo {
+    flex: 0 0 auto;
+  }
+
+  .logo h1 {
+    font-size: 1.15rem;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    flex-shrink: 0;
+    background-color: var(--success-color);
+    border-radius: 2px;
+    transition: transform 200ms ease, opacity 200ms ease;
+  }
+
+  .menu-toggle:focus-visible {
+    outline: 2px solid var(--success-color);
+    outline-offset: 2px;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-bottom: 1px solid #e8e8e8;
+    box-shadow: 0 12px 24px rgba(9, 14, 10, 0.12);
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 4px 16px 12px;
+    z-index: 999;
+  }
+
+  .menu.is-open {
+    display: flex;
+  }
+
+  .menu ul {
+    width: 100%;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .menu ul:last-child {
+    border-bottom: none;
+  }
+
+  .menu a {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+
+  .menu a i {
+    font-size: 1.25rem;
+  }
+}
+
+/* 1. Mobile Responsive (320px - 425px) */
+@media (max-width: 425.98px) {
+  .container {
+    width: 100%;
+    padding: 0 14px;
+  }
+
+  /* Hero & Search Bar */
+  .hero {
+    min-height: auto;
+    padding: 36px 0 32px;
+    margin-bottom: 0;
+    background-image: none;
+    background-color: var(--bg-dark, #090e0a);
+  }
+
+  .hero-content {
+    padding: 0;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(1.6rem, 7vw, 2rem);
+    line-height: 1.2;
+  }
+
+  .hero-content h1 br,
+  .hero-content p br {
+    display: none;
+  }
+
+  .hero-content p {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin-top: 12px;
+  }
+
+  .find_cabin {
+    position: static;
+    margin-top: 24px;
+    padding: 16px;
+    box-shadow: 0 10px 24px rgba(9, 14, 10, 0.14);
+  }
+
+  .cabin {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cabin input,
+  .cabin select {
+    min-width: 0;
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .search-button label {
+    display: none;
+  }
+
+  .search-button button {
+    width: 100%;
+    padding: 13px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  /* Discover Cabins & Inspiration */
+  .discover_cabin {
+    margin: 40px 0;
+  }
+
+  .insprition {
+    margin: 40px 0 0;
+    padding: 36px 0;
+  }
+
+  .cabin_heading h2 {
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .underline {
+    width: 64px;
+    max-width: 64px;
+    margin-top: 8px;
+  }
+
+  .cabin_des {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 16px 0 24px;
+  }
+
+  .cabi,
+  .inspri {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .all_cabin,
+  .all_inspri {
+    width: auto;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .cabins {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 24px 0 0;
+  }
+
+  .cabin_card {
+    width: 100%;
+  }
+
+  .cabin_cnt,
+  .inspri_cnt {
+    height: auto;
+    min-height: 0;
+    padding: 16px;
+  }
+
+  .cabin_name_price {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    margin: 8px 0 10px;
+  }
+
+  .cabin_name,
+  .getaway {
+    font-size: 1.125rem;
+  }
+
+  .cabin_price {
+    font-size: 1.1rem;
+  }
+
+  .cabin_rate {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* Testimonial */
+  .wonderful {
+    height: auto;
+    min-height: 0;
+    background-image: none;
+    background-color: var(--secondary-color, #22223c);
+  }
+
+  .wonderful_cnt {
+    padding: 44px 0;
+  }
+
+  .space {
+    display: none;
+  }
+
+  .truly {
+    width: 100%;
+  }
+
+  .truly h2 {
+    font-size: 1.65rem;
+    line-height: 1.25;
+  }
+
+  .truly p {
+    font-size: 0.9rem;
+    margin-top: 16px;
+  }
+
+  .wanderful_review ul {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* Unwind / Video */
+  .unwind {
+    margin: 40px 0;
+  }
+
+  .unwind_cnt {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .unwind_description,
+  .unwind_video {
+    width: 100%;
+  }
+
+  .unwind_description h2 {
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .unwind_description p {
+    font-size: 0.9rem;
+    margin: 14px 0;
+  }
+
+  .unwind_video video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 615 / 375;
+  }
+
+  .unwind_video iframe {
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Spirit CTA Banner */
+  .catch_all {
+    padding: 36px 0;
+  }
+
+  .sprit {
+    height: auto;
+    min-height: 0;
+    padding: 32px 20px;
+    background-image: none;
+    background-color: var(--success-color, #233d2c);
+  }
+
+  .sprit_cnt h2 {
+    font-size: 1.6rem;
+    line-height: 1.25;
+  }
+
+  .sprit_cnt h2 br,
+  .sprit_cnt p br {
+    display: none;
+  }
+
+  .sprit_text {
+    font-size: 0.875rem;
+    margin: 14px 0 22px;
+  }
+
+  .sprit_cnt a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 13px 18px;
+    font-size: 0.95rem;
+  }
+
+  /* FAQ */
+  .asked_question {
+    margin: 40px 0;
+  }
+
+  .questions h2 {
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .questions_and_answers {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .question,
+  .answer {
+    width: 100%;
+  }
+
+  .question h3 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+  }
+
+  .question p {
+    font-size: 0.875rem;
+  }
+
+  .answer {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .answer_text {
+    font-size: 0.875rem;
+  }
+
+  /* Footer Banner */
+  footer {
+    padding: 44px 0;
+    background-image: none;
+    background-color: var(--bg-dark, #090e0a);
+  }
+
+  .footer_logo h1 {
+    font-size: 1.6rem;
+    line-height: 1.25;
+  }
+
+  .footer_logo h1 br,
+  .footer_logo p br {
+    display: none;
+  }
+
+  .footer_logo p {
+    font-size: 0.875rem;
+    margin: 14px 0 0;
+  }
+
+  .footer_getwat_btn {
+    margin-top: 24px;
+  }
+
+  .footer_getwat_btn a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 13px 16px;
+  }
+
+  /* Footer Menu, Newsletter & Bottom Bar */
+  .footer_menu_content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px 0;
+  }
+
+  .menues h3 {
+    margin-bottom: 10px;
+  }
+
+  .menues h3:empty {
+    display: none;
+  }
+
+  .second_menu {
+    margin-top: 16px;
+  }
+
+  .newsletter {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 24px 0;
+  }
+
+  .news_cnt,
+  .form {
+    width: 100%;
+  }
+
+  .form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .form input,
+  .form button {
+    width: 100%;
+  }
+
+  .web_info {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  .footer_social {
+    justify-content: center;
+    gap: 16px;
+  }
+}
+
+/* 2. Small Desktop / Laptop (426px - 1199px) */
+@media (min-width: 426px) and (max-width: 1199px) {
+  .cabin {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+    gap: 12px;
+  }
+
+  .cabin input,
+  .cabin select {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .search-button button {
+    width: 100%;
+    white-space: nowrap;
+  }
+
+  .cabin_des {
+    align-items: baseline;
+    gap: 16px;
+  }
+
+  .cabi,
+  .inspri {
+    width: auto;
+    flex: 1;
+  }
+
+  .all_cabin,
+  .all_inspri {
+    width: auto;
+    white-space: nowrap;
+  }
+
+  .cabin_card {
+    width: auto;
+    flex: 1 1 0;
+  }
+
+  .cabin_cnt,
+  .inspri_cnt {
+    height: auto;
+    min-height: 200px;
+  }
+
+  .cabin_name_price {
+    gap: 10px;
+  }
+
+  .unwind_cnt {
+    align-items: center;
+    gap: 32px;
+  }
+
+  .unwind_video video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 615 / 375;
+  }
+
+  .footer_menu_content {
+    gap: 24px;
+  }
+}
+
+/* 3. Tablet Header Spacing (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .header_content {
+    gap: 20px;
+  }
+
+  .menu {
+    gap: 20px;
+  }
+}
+
+/* 3. Tablet (426px - 991px) */
+@media (min-width: 426px) and (max-width: 991px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  /* Hero & Search Bar */
+  .hero {
+    min-height: auto;
+    padding: 112px 0 44px;
+    margin-bottom: 0;
+    background-image:
+      linear-gradient(
+        to right,
+        rgba(9, 14, 10, 0.96) 0%,
+        rgba(9, 14, 10, 0.88) 55%,
+        rgba(9, 14, 10, 0.45) 100%
+      ),
+      url("../images/banner.jpg");
+  }
+
+  .hero-content {
+    padding: 24px 0 0;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2rem, 5vw, 2.5rem);
+    line-height: 1.2;
+  }
+
+  .hero-content p br {
+    display: none;
+  }
+
+  .hero-content p {
+    max-width: 560px;
+    line-height: 1.6;
+  }
+
+  .find_cabin {
+    position: static;
+    margin-top: 32px;
+    box-shadow: 0 12px 30px rgba(9, 14, 10, 0.14);
+  }
+
+  .cabin {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .search-button {
+    grid-column: 1 / -1;
+  }
+
+  .search-button label {
+    display: none;
+  }
+
+  /* Sections spacing & headings */
+  .discover_cabin {
+    margin: 56px 0;
+  }
+
+  .insprition {
+    margin: 56px 0 0;
+    padding: 48px 0;
+  }
+
+  .cabin_heading h2,
+  .unwind_description h2,
+  .questions h2 {
+    font-size: clamp(1.4rem, 3.6vw, 1.75rem);
+  }
+
+  .underline {
+    width: 96px;
+    max-width: 96px;
+    margin-top: 8px;
+  }
+
+  .cabins {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 32px 0;
+  }
+
+  .cabin_card {
+    width: 100%;
+  }
+
+  /* Testimonial */
+  .wonderful {
+    height: auto;
+    min-height: 460px;
+    background-size: cover;
+    background-image:
+      linear-gradient(
+        to left,
+        rgba(16, 12, 24, 0.72),
+        rgba(16, 12, 24, 0.35)
+      ),
+      url("../images/Purple woman.jpg");
+  }
+
+  .wonderful_cnt {
+    padding: 72px 0;
+  }
+
+  .space {
+    width: 35%;
+  }
+
+  .truly {
+    width: 65%;
+  }
+
+  .truly h2 {
+    font-size: clamp(1.85rem, 4.5vw, 2.5rem);
+    line-height: 1.2;
+  }
+
+  /* Unwind / Video */
+  .unwind {
+    margin: 56px 0;
+  }
+
+  .unwind_cnt {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+  }
+
+  .unwind_description,
+  .unwind_video {
+    width: 100%;
+  }
+
+  .unwind_video iframe {
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Spirit CTA Banner */
+  .catch_all {
+    padding: 56px 0;
+  }
+
+  .sprit {
+    height: auto;
+    min-height: 380px;
+    padding: 56px 40px;
+    background-size: cover;
+  }
+
+  .sprit_cnt h2 {
+    font-size: clamp(1.85rem, 4.5vw, 2.5rem);
+    line-height: 1.2;
+  }
+
+  .sprit_cnt p br {
+    display: none;
+  }
+
+  .sprit_cnt a {
+    display: inline-block;
+  }
+
+  /* FAQ */
+  .asked_question {
+    margin: 56px 0;
+  }
+
+  .questions_and_answers {
+    gap: 20px;
+    align-items: center;
+  }
+
+  /* Footer */
+  footer {
+    padding: 64px 0;
+  }
+
+  .footer_logo h1 {
+    font-size: clamp(1.85rem, 4.5vw, 2.5rem);
+    line-height: 1.2;
+  }
+
+  .footer_logo p br {
+    display: none;
+  }
+
+  .footer_menu_content {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+
+  .newsletter {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .news_cnt,
+  .form {
+    width: 100%;
+  }
+
+  .form form {
+    display: flex;
+    gap: 12px;
+  }
+
+  .form input {
+    flex: 1;
+    width: auto;
+  }
+
+  .form button {
+    width: auto;
+    white-space: nowrap;
+    padding: 12px 20px;
+  }
+}
+
+/* 4. Large Phone / Mobile Landscape (426px - 767px) */
+@media (min-width: 426px) and (max-width: 767px) {
+  .hero {
+    padding: 48px 0 36px;
+    background-image: none;
+    background-color: var(--bg-dark, #090e0a);
+  }
+
+  .hero-content {
+    padding: 0;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(1.75rem, 6.5vw, 2.25rem);
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+    margin-top: 16px;
+  }
+
+  .cabin_des {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 20px 0;
+  }
+
+  .cabins {
+    grid-template-columns: 1fr;
+    margin: 24px 0;
+  }
+
+  .cabin_cnt,
+  .inspri_cnt {
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .cabin_name_price {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+
+  .wonderful {
+    min-height: 0;
+    background-image: none;
+    background-color: var(--secondary-color, #22223c);
+  }
+
+  .sprit {
+    background-image: none;
+    background-color: var(--success-color, #233d2c);
+  }
+
+  footer {
+    background-image: none;
+    background-color: var(--bg-dark, #090e0a);
+  }
+
+  .wonderful_cnt {
+    padding: 56px 0;
+  }
+
+  .space {
+    display: none;
+  }
+
+  .truly {
+    width: 100%;
+  }
+
+  .wanderful_review ul {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .questions_and_answers {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    margin-top: 24px;
+  }
+
+  .question,
+  .answer {
+    width: 100%;
+  }
+
+  .answer {
+    padding: 16px 18px;
+    gap: 12px;
+  }
+
+  .web_info {
+    flex-direction: column;
+    text-align: center;
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .footer_social {
+    justify-content: center;
+    gap: 16px;
+  }
+}
+
+/* 5. Medium Mobile Portrait (426px - 575px) */
+@media (min-width: 426px) and (max-width: 575px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .find_cabin {
+    padding: 16px;
+    margin-top: 24px;
+  }
+
+  .cabin {
+    grid-template-columns: 1fr;
+  }
+
+  .search-button {
+    grid-column: auto;
+  }
+
+  .discover_cabin {
+    margin: 44px 0;
+  }
+
+  .insprition {
+    margin: 44px 0 0;
+    padding: 36px 0;
+  }
+
+  .underline {
+    width: 72px;
+    max-width: 72px;
+  }
+
+  .catch_all {
+    padding: 40px 0;
+  }
+
+  .sprit {
+    min-height: 320px;
+    padding: 36px 24px;
+  }
+
+  .sprit_cnt h2 br {
+    display: none;
+  }
+
+  .sprit_cnt a {
+    width: 100%;
+    text-align: center;
+    padding: 14px 20px;
+  }
+
+  footer {
+    padding: 48px 0;
+  }
+
+  .footer_logo h1 br {
+    display: none;
+  }
+
+  .footer_getwat_btn {
+    margin-top: 28px;
+  }
+
+  .footer_getwat_btn a {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer_menu_content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 16px;
+  }
+
+  .menues h3:empty {
+    display: none;
+  }
+
+  .form form {
+    flex-direction: column;
+  }
+
+  .form input,
+  .form button {
+    width: 100%;
+  }
+}
+
+/* 6. Compact Mobile Content (320px - 767px: show less secondary info) */
+@media (max-width: 767px) {
+  /* Hero: keep heading + search form above the fold */
+  .hero-content > p {
+    display: none;
+  }
+
+  /* Discover Cabins & Inspiration: hide intro copy & long card descriptions */
+  .cabi,
+  .inspri,
+  .cabin_cnt > p:not(.info),
+  .inspri_cnt > p:not(.info_inspri) {
+    display: none;
+  }
+
+  .cabin_des {
+    margin: 12px 0 20px;
+  }
+
+  /* Show only 1 card per section on mobile */
+  .cabins {
+    grid-template-columns: 1fr;
+  }
+
+  .cabins .cabin_card:not(:first-child) {
+    display: none;
+  }
+
+  /* Testimonial: keep only the first concise paragraph */
+  .truly > p:nth-of-type(2) {
+    display: none;
+  }
+
+  /* Hide video section on mobile */
+  .unwind {
+    display: none;
+  }
+
+  /* Spirit CTA Banner: keep heading + action button */
+  .sprit_text {
+    display: none;
+  }
+
+  .sprit_cnt h2 {
+    margin-bottom: 24px;
+  }
+
+  /* FAQ: show group titles + clickable links without preview bullet lines */
+  .question p {
+    display: none;
+  }
+
+  .question h3 {
+    margin-bottom: 0;
+  }
+
+  /* Footer Banner: keep heading + action button */
+  footer {
+    padding: 36px 0;
+  }
+
+  .footer_content {
+    text-align: center;
+  }
+
+  footer .footer_logo p {
+    display: none;
+  }
+
+  .footer_getwat_btn {
+    margin-top: 20px;
+  }
+
+  .footer_getwat_btn a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+  }
+
+  /* Footer Menus: balanced 2x2 grid (hide duplicate sublists & untitled extra column) */
+  .footer_menu_content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 16px;
+    padding: 24px 0 18px;
+  }
+
+  .footer_menu_content .second_menu,
+  .footer_menu_content .menues:nth-child(4) {
+    display: none;
+  }
+
+  .menues h3 {
+    margin-bottom: 10px;
+  }
+
+  .menues ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  /* Hero Search Form (426px - 767px) */
+  .find_cabin {
+    position: static;
+    margin-top: 22px;
+    padding: 16px;
+    border-radius: 6px;
+    box-shadow: 0 10px 24px rgba(9, 14, 10, 0.16);
+  }
+
+  .cabin {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: end;
+  }
+
+  .cabin .location,
+  .cabin .travellers,
+  .cabin .search-button {
+    grid-column: 1 / -1;
+  }
+
+  .cabin label {
+    font-size: 0.7rem;
+    letter-spacing: 0.03em;
+    margin-bottom: 4px;
+  }
+
+  .cabin input,
+  .cabin select {
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    padding: 10px 12px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    line-height: 1.2;
+  }
+
+  .travellers select {
+    padding-right: 34px;
+  }
+
+  .search-button label {
+    display: none;
+  }
+
+  .search-button button {
+    width: 100%;
+    height: 44px;
+    margin-top: 2px;
+    padding: 0 16px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  /* Newsletter: compact centered header + inline form (426px - 767px) */
+  .newsletter {
+    padding: 18px 0;
+    gap: 12px;
+  }
+
+  .news_cnt h3 {
+    text-align: center;
+  }
+
+  .news_cnt p {
+    display: none;
+  }
+
+  .form form {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .form input,
+  .form button {
+    height: 44px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+  }
+
+  .form input {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    padding: 0 14px;
+    border: 1px solid #2e3436;
+  }
+
+  .form input::placeholder {
+    color: #9ea6ad;
+  }
+
+  .form button {
+    flex: 0 0 auto;
+    width: auto;
+    padding: 0 18px;
+    white-space: nowrap;
+    font-weight: 600;
+  }
+
+  .footer_underline {
+    margin-top: 4px;
+  }
+
+  /* Bottom bar: balanced vertical alignment */
+  .web_info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 18px 0 24px;
+  }
+
+  .footer_logo h2 {
+    font-size: 1rem;
+  }
+
+  .footer_social {
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .footer_social a {
+    font-size: 1rem;
+  }
+
+  /* Compact Typography (426px - 767px) */
+  .logo h1 {
+    font-size: 1.05rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.6rem;
+    line-height: 1.22;
+  }
+
+  .truly h2,
+  .sprit_cnt h2,
+  footer .footer_logo h1 {
+    font-size: 1.4rem;
+    line-height: 1.25;
+  }
+
+  .cabin_heading h2,
+  .unwind_description h2,
+  .questions h2 {
+    font-size: 1.2rem;
+    line-height: 1.28;
+  }
+
+  .cabin_name,
+  .getaway,
+  .cabin_price {
+    font-size: 1.05rem;
+  }
+
+  .question h3,
+  .menues h3,
+  .news_cnt h3 {
+    font-size: 0.95rem;
+  }
+
+  .truly p,
+  .unwind_description p {
+    font-size: 0.85rem;
+    line-height: 1.55;
+  }
+
+  .cabin_cnt p,
+  .inspri_cnt p,
+  .answer_text,
+  .all_cabin,
+  .all_inspri {
+    font-size: 0.82rem;
+  }
+
+  .info,
+  .info_inspri,
+  .cabin_review,
+  .wanderful_review li,
+  .menues a,
+  .copyright {
+    font-size: 0.78rem;
+  }
+}
+
+/* Smaller Mobile Typography (320px - 425px) */
+@media (max-width: 425.98px) {
+  .hero-content h1 {
+    font-size: 1.45rem;
+  }
+
+  .truly h2,
+  .sprit_cnt h2,
+  footer .footer_logo h1 {
+    font-size: 1.25rem;
+  }
+
+  .cabin_heading h2,
+  .unwind_description h2,
+  .questions h2 {
+    font-size: 1.1rem;
+  }
+
+  .cabin_name,
+  .getaway,
+  .cabin_price {
+    font-size: 0.98rem;
+  }
+
+  .question h3,
+  .menues h3,
+  .news_cnt h3 {
+    font-size: 0.9rem;
+  }
+
+  .truly p,
+  .unwind_description p {
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+
+  .cabin_cnt p,
+  .inspri_cnt p,
+  .answer_text,
+  .all_cabin,
+  .all_inspri {
+    font-size: 0.78rem;
+  }
+
+  .info,
+  .info_inspri,
+  .cabin_review,
+  .wanderful_review li,
+  .menues a,
+  .copyright {
+    font-size: 0.74rem;
+  }
+
+  /* Hero Search Form (320px - 425px): single column so date inputs never clip */
+  .find_cabin {
+    margin-top: 18px;
+    padding: 14px;
+  }
+
+  .cabin {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .cabin .location,
+  .cabin .travellers,
+  .cabin .search-button {
+    grid-column: auto;
+  }
+
+  .cabin label {
+    font-size: 0.68rem;
+  }
+
+  .cabin input,
+  .cabin select,
+  .search-button button {
+    height: 42px;
+    font-size: 0.84rem;
+  }
+
+  /* Newsletter Form (320px - 425px): stacked full-width controls */
+  .form form {
+    flex-direction: column;
+  }
+
+  .form input,
+  .form button {
+    width: 100%;
+    height: 42px;
+    font-size: 0.84rem;
+  }
+}

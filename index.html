@@ -17,6 +17,7 @@
             crossorigin="anonymous" referrerpolicy="no-referrer">
         <!-- CSS Stylesheets -->
         <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
     </head>
     <body>
 
@@ -27,7 +28,15 @@
                         <h1><span>Tiny Cabin</span></h1>
                     </div>
 
-                    <nav class="menu">
+                    <button class="menu-toggle" type="button"
+                        aria-label="Toggle navigation menu"
+                        aria-expanded="false" aria-controls="primary-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+
+                    <nav class="menu" id="primary-menu">
                         <ul><li><a href>Our cabins</a></li></ul>
                         <ul><li><a href>Get inspired</a></li></ul>
                         <ul><li><a href>Gift a stay</a></li></ul>
@@ -592,5 +601,55 @@
                         </ul>
                 </div>
             </div>
+        </div>
+
+        <script>
+            (function () {
+                var toggle = document.querySelector(".menu-toggle");
+                var menu = document.getElementById("primary-menu");
+                if (!toggle || !menu) return;
+
+                function setOpen(open) {
+                    toggle.setAttribute("aria-expanded", String(open));
+                    menu.classList.toggle("is-open", open);
+                }
+
+                toggle.addEventListener("click", function () {
+                    var isOpen = toggle.getAttribute("aria-expanded") === "true";
+                    setOpen(!isOpen);
+                });
+
+                menu.querySelectorAll("a").forEach(function (link) {
+                    link.addEventListener("click", function () {
+                        setOpen(false);
+                    });
+                });
+
+                document.addEventListener("click", function (event) {
+                    if (
+                        menu.classList.contains("is-open") &&
+                        !event.target.closest("header")
+                    ) {
+                        setOpen(false);
+                    }
+                });
+
+                document.addEventListener("keydown", function (event) {
+                    if (
+                        event.key === "Escape" &&
+                        menu.classList.contains("is-open")
+                    ) {
+                        setOpen(false);
+                        toggle.focus();
+                    }
+                });
+
+                window.addEventListener("resize", function () {
+                    if (window.innerWidth > 767) {
+                        setOpen(false);
+                    }
+                });
+            })();
+        </script>
         </body>
     </html>
