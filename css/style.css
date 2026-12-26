@@ -21,7 +21,6 @@ header {
 
 .header_content {
   display: flex;
-  flex-direction: row-reverse;
   align-items: center;
   justify-content: space-between;
   gap: 32px;
