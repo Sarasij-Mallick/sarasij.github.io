@@ -1,0 +1,670 @@
+@import "variables.css";
+@import "layout.css";
+@import "reset.css";
+@import "typography.css";
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: var(--secondary-font-family);
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid #e8e8e8;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 80px;
+}
+
+.header_content {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 84px;
+}
+
+.logo {
+  flex: 0 0 auto;
+  color: var(--success-color);
+}
+
+.logo h1 {
+  margin: 0;
+  font-family: var(--primary-font-family);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.logo h1::after {
+  content: "Tiny Cabin";
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 36px);
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: var(--secondary-color);
+  font-family: var(--primary-font-family);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.menu a:hover {
+  color: var(--success-color);
+}
+
+.menu a:focus-visible {
+  outline: 2px solid var(--success-color);
+  outline-offset: 4px;
+}
+
+.hero {
+  width: 100%;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-dark, #090e0a);
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(9, 14, 10, 1) 0%,
+      rgba(9, 14, 10, 1) 28%,
+      rgba(9, 14, 10, 0.94) 42%,
+      rgba(9, 14, 10, 0.6) 62%,
+      rgba(9, 14, 10, 0.15) 80%,
+      transparent 100%
+    ),
+    url("../images/banner.jpg");
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  margin-bottom: 100px;
+}
+
+.hero .container {
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  max-width: 100%;
+  padding: 50px 0;
+  position: relative;
+}
+
+.hero-title {
+  font-family: var(--primary-font-family);
+  font-size: clamp(2.3rem, 4.2vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.22;
+  color: white;
+  margin-bottom: 24px;
+  letter-spacing: -0.01em;
+}
+
+.hero-content h1 {
+  color: #fff;
+  font-size: 44px;
+  font-family: var(--primary-font-family);
+}
+
+.hero-content span {
+  color: var(--primary-color);
+}
+
+.hero-content p {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.find_cabin {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  padding: 20px;
+  bottom: -170px;
+  box-shadow: 0 12px 30px rgba(9, 14, 10, 0.14);
+}
+
+.cabin {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.cabin input,
+.cabin select {
+  width: 100%;
+  min-width: 220px;
+  font: inherit;
+}
+
+.cabin label {
+  margin-bottom: 6px;
+  color: var(--secondary-color);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.location input,
+.check_in input,
+.check_out input {
+  background-color: #eaeaea;
+  border: none;
+  padding: 12px;
+}
+
+.travellers select {
+  background-color: #eaeaea;
+  padding: 12px;
+  border: none;
+}
+
+.location label,
+.check_in label,
+.check_out label,
+.travellers label,
+.search-button label {
+  display: block;
+}
+
+.search-button button {
+  padding: 12px;
+  background-color: var(--success-color);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+.search-button button:hover {
+  background-color: #315840;
+}
+
+.search-button button:focus-visible,
+.cabin input:focus-visible,
+.cabin select:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.search-status {
+  display: none;
+  margin-top: 12px;
+  color: var(--secondary-color);
+  font-size: 0.9rem;
+}
+
+.search-status:not(:empty) {
+  display: block;
+}
+
+.discover_cabin {
+  margin: 70px 0;
+}
+
+.insprition {
+  margin: 70px 0 0 0;
+  padding: 50px 0;
+  background-color: #f2faf9;
+}
+
+.cabin_heading h2 {
+  color: var(--secondary-color);
+  font-family: var(--primary-font-family);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.underline {
+  background-color: var(--primary-color);
+  max-width: 10%;
+  min-height: 2px;
+}
+
+.cabin_des {
+  margin: 30px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cabin_card {
+  width: 33%;
+}
+
+.cabi {
+  width: 90%;
+}
+
+.all_cabin {
+  width: 10%;
+}
+
+.inspri {
+  width: 85%;
+}
+
+.all_inspri {
+  width: 15%;
+}
+
+.cabins {
+  margin: 50px 0;
+  display: flex;
+  gap: 20px;
+}
+
+.cabin_cnt {
+  background-color: var(--top-card-bg-color);
+  padding: 14px;
+  height: 200px;
+}
+
+.inspri_cnt {
+  background-color: var(--bottom-card-bg-color);
+  padding: 14px;
+  color: #fff;
+  height: 190px;
+  font-size: 14px;
+}
+
+.info {
+  color: var(--info-color);
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.info_inspri {
+  color: var(--info-color);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.cabin_name_price {
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  margin: 12px 0;
+}
+
+.cabin_name {
+  font-size: 20px;
+  font-family: var(--primary-font-family);
+}
+
+.getaway {
+  font-size: 20px;
+  font-family: var(--primary-font-family);
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.cabin_cnt p {
+  color: #e0f2eb;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.cabin_rate {
+  display: flex;
+  gap: 10px;
+}
+
+.cabin_star ul {
+  display: flex;
+  list-style: none;
+}
+
+.cabin_star i {
+  color: var(--info-color);
+  font-size: 13px;
+}
+
+.cabin_img {
+  width: 100%;
+}
+
+.cabin_img img {
+  width: 100%;
+}
+
+.cabin_price {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.wonderful {
+  background-image: url("../images/Purple woman.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 623px;
+}
+
+.wonderful_cnt {
+  display: flex;
+  padding: 100px 0;
+}
+
+.space {
+  width: 60%;
+}
+
+.truly {
+  width: 40%;
+}
+
+.truly h2 {
+  font-size: 44px;
+  color: #fff;
+  font-family: var(--primary-font-family);
+}
+
+.truly p {
+  color: #fff;
+  margin-top: 25px;
+  font-size: 15px;
+}
+
+.wanderful_review {
+  margin-top: 20px;
+}
+
+.wanderful_review ul {
+  list-style: none;
+  display: flex;
+}
+
+.wanderful_review li {
+  color: #fff;
+  font-size: 13px;
+}
+
+.wanderful_review i {
+  color: #1c9d4d;
+}
+
+.unwind {
+  margin: 70px 0;
+}
+
+.unwind_cnt {
+  display: flex;
+  justify-content: space-between;
+}
+
+.unwind_description {
+  width: 40%;
+}
+
+.unwind_description h2 {
+  font-size: 28px;
+  font-weight: 600;
+  font-family: var(--primary-font-family);
+  color: var(--secondary-color);
+}
+
+.unwind_description p {
+  font-size: 14px;
+  margin: 20px 0;
+  color: var(--subtext-color);
+}
+
+.unwind_video {
+  width: 55%;
+}
+
+.unwind_video iframe {
+  min-width: 100%;
+  height: 500px;
+}
+
+.catch_all {
+  padding: 70px 0;
+  background-color: #f2faf9;
+}
+
+.sprit {
+  width: 100%;
+  background-image: url("../images/BGimage1.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 500px;
+  padding: 80px;
+}
+
+.sprit_cnt h2 {
+  color: #fff;
+  font-size: 44px;
+  font-family: var(--primary-font-family);
+}
+
+.sprit_text {
+  margin-top: 20px;
+  margin-bottom: 30px;
+  color: #d6d2d2;
+  font-size: 14px;
+}
+
+.sprit_cnt a {
+  text-decoration: none;
+  padding: 15px 28px;
+  font-size: 16px;
+  background-color: var(--primary-color);
+  border-radius: 5px;
+}
+
+.asked_question {
+  margin: 70px 0;
+}
+
+.questions h2 {
+  font-size: 28px;
+  font-weight: 600;
+  font-family: var(--primary-font-family);
+  color: var(--secondary-color);
+}
+
+.questions_and_answers {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.question {
+  width: 50%;
+}
+
+.answer {
+  width: 50%;
+  background-color: var(--primary-color);
+  border-radius: 5px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question h3 {
+  font-size: 17px;
+  font-weight: 600;
+  font-family: var(--primary-font-family);
+  color: var(--subtext-color);
+  margin-bottom: 10px;
+}
+
+.question p {
+  font-size: 14px;
+  color: var(--subtext-color);
+}
+
+.answer_text {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+footer {
+  background-image: url("../images/escape.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 90px 0;
+}
+
+.footer_logo h1 {
+  font-size: 44px;
+  font-family: var(--primary-font-family);
+  color: #fff;
+}
+
+.footer_logo p {
+  color: #fff;
+  font-size: 14px;
+  margin: 20px 0;
+}
+
+.footer_getwat_btn {
+  margin-top: 40px;
+}
+
+.footer_getwat_btn a {
+  text-decoration: none;
+  padding: 12px 15px;
+  font-size: 14px;
+  background-color: var(--info-color);
+  color: #173333;
+  border-radius: 5px;
+}
+
+.footer_menu {
+  background-color: #0c1011;
+}
+
+.footer_menu_content {
+  padding: 30px 0;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.menues h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #c5fbd8;
+  margin-bottom: 20px;
+}
+
+.menues a {
+  text-decoration: none;
+  font-size: 13px;
+  color: var(--footer-menu-color);
+}
+
+.second_menu {
+  margin-top: 30px;
+}
+
+.newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 30px 0;
+}
+
+.news_cnt {
+  width: 40%;
+}
+
+.news_cnt h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #c5fbd8;
+}
+
+.news_cnt p {
+  font-size: 13px;
+  color: var(--footer-menu-color);
+  margin-top: 10px;
+}
+
+.form {
+  width: 50%;
+}
+
+.form input {
+  width: 50%;
+  padding: 12px;
+  border: none;
+  background-color: #1a1d1e;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.form button {
+  width: 35%;
+  padding: 12px;
+  border-radius: 5px;
+  background-color: #f4bd4f;
+  color: #333333;
+  border: none;
+  cursor: pointer;
+}
+
+.footer_underline {
+  background-color: #346769;
+  max-width: 100%;
+  min-height: 1px;
+  margin-top: 20px;
+}
+
+.web_info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.footer_logo h2 {
+  font-size: 17px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.footer_log span {
+  color: #f4bd4f;
+}
+
+.copyright {
+  font-size: 13px;
+  color: var(--footer-menu-color);
+}
+
+.footer_social {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  color: var(--footer-menu-color);
+}
+
+
+

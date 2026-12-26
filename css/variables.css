@@ -1,0 +1,18 @@
+:root {
+  /* Colors */
+  --primary-color: #f5b963;
+  --secondary-color: #22223c;
+  --success-color: #233d2c;
+  --subtext-color: #47475f;
+  --info-color: #d7fff1;
+  --top-card-bg-color: #2b3030;
+  --bottom-card-bg-color: #596363;
+  --footer-menu-color: #c1c7cd;
+
+  /* Theme Specific Colors */
+  --bg-dark: #090e0a;
+
+  /* Fonts */
+  --primary-font-family: "Volkhov", sans-serif;
+  --secondary-font-family: "Open Sans", sans-serif;
+}

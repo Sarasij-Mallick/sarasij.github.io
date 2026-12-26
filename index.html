@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Tiny Cabin - Leave the office behind and unwind</title>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap"
+            rel="stylesheet">
+
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+            integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+            crossorigin="anonymous" referrerpolicy="no-referrer">
+        <!-- CSS Stylesheets -->
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+
+        <header>
+            <div class="container">
+                <div class="header_content">
+                    <div class="logo">
+                        <h1><span></span></h1>
+                    </div>
+
+                    <nav class="menu">
+                        <ul><li><a href>Our cabins</a></li></ul>
+                        <ul><li><a href>Get inspired</a></li></ul>
+                        <ul><li><a href>Gift a stay</a></li></ul>
+                        <ul><li><a href>About us</a></li></ul>
+                        <ul><li><a href><i
+                                        class="fa-solid fa-circle-user"></i></a></li></ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <div class="hero">
+            <div class="container">
+
+                <div class="hero-content">
+                    <h1>
+                        Leave the office behind <br />and
+                        <span>unwind</span>
+                    </h1>
+                    <p>
+                        Welcome to our cozy cabin nestled in the heart of
+                        the
+                        mountains! <br>
+                        Our cabin is the perfect getaway for
+                        those
+                        seeking peace and <br>
+                        relaxation in a natural setting.
+                    </p>
+
+                    <div class="find_cabin">
+                        <form class="cabin">
+                            <div class="location">
+                                <label for="location">I want to go</label>
+                                <input type="text" id="location" name="location"
+                                    placeholder="Where do you want to go?"
+                                    required>
+                            </div>
+
+                            <div class="check_in">
+                                <label for="check-in">Check in</label>
+                                <input type="date" id="check-in" name="check_in"
+                                    required>
+                            </div>
+
+                            <div class="check_out">
+                                <label for="check-out">Check out</label>
+                                <input type="date" id="check-out"
+                                    name="check_out"
+                                    required>
+                            </div>
+
+                            <div class="travellers">
+                                <label for="travellers">Travellers</label>
+                                <select name="travellers" id="travellers">
+                                    <option value="1">1 Traveller</option>
+                                    <option value="2">2 Travellers</option>
+                                    <option value="3">3 Travellers</option>
+                                    <option value="4">4 Travellers</option>
+                                    <option value="5">5 Travellers</option>
+                                    <option value="6">6 Travellers</option>
+                                </select>
+                            </div>
+
+                            <div class="search-button">
+                                <label for="search-button">&nbsp;</label>
+                                <button type="submit" id="search-button">Find
+                                    available cabins</button>
+                            </div>
+                        </form>
+                        <p class="search-status" role="status"
+                            aria-live="polite"></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="discover_cabin">
+            <div class="container">
+                <div class="cabin_heading">
+                    <h2>Discover our idyllic countryside cabins</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="cabin_des">
+                    <p class="cabi">Fully equipped kitchen and bathroom with
+                        plenty of
+                        walking and cycling routes to explore.</p>
+
+                    <a class="all_cabin" href>View all cabins</a>
+                </div>
+
+                <div class="cabins">
+                    <div class="cabin_card">
+                        <div class="cabin_img">
+                            <img src="images/rustic.jpg" alt>
+                        </div>
+
+                        <div class="cabin_cnt">
+
+                            <p class="info">Hampshire · England</p>
+
+                            <div class="cabin_name_price">
+                                <h2 class="cabin_name">Rustic country
+                                    retreat</h2>
+                                <p class="cabin_price">£210pp</p>
+                            </div>
+
+                            <p>Step outside and take in the stunning views. Our
+                                cabin sits on a quiet and secluded property,
+                                providing the perfect setting for a peaceful
+                                retreat.</p>
+
+                            <div class="cabin_rate">
+                                <div class="cabin_star">
+                                    <ul>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-regular fa-star"></i></li>
+                                    </ul>
+                                </div>
+                                <p class="cabin_review">82 reviews</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cabin_card">
+                        <div class="cabin_img">
+                            <img src="images/cabin.jpg" alt>
+                        </div>
+
+                        <div class="cabin_cnt">
+
+                            <p class="info">Norfolk · England</p>
+
+                            <div class="cabin_name_price">
+                                <h2 class="cabin_name">Cozy getaway cabin</h2>
+                                <p class="cabin_price">£210pp</p>
+                            </div>
+
+                            <p>Step outside and take in the stunning views. Our
+                                cabin sits on a quiet and secluded property,
+                                providing the perfect setting for a peaceful
+                                retreat.</p>
+
+                            <div class="cabin_rate">
+                                <div class="cabin_star">
+                                    <ul>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-regular fa-star"></i></li>
+                                    </ul>
+                                </div>
+                                <p class="cabin_review">82 reviews</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cabin_card">
+                        <div class="cabin_img">
+                            <img src="images/retreat.jpg" alt>
+                        </div>
+
+                        <div class="cabin_cnt">
+
+                            <p class="info">Hampshire · England</p>
+
+                            <div class="cabin_name_price">
+                                <h2 class="cabin_name">Rustic country
+                                    retreat</h2>
+                                <p class="cabin_price">£210pp</p>
+                            </div>
+
+                            <p>Step outside and take in the stunning views. Our
+                                cabin sits on a quiet and secluded property,
+                                providing the perfect setting for a peaceful
+                                retreat.</p>
+
+                            <div class="cabin_rate">
+                                <div class="cabin_star">
+                                    <ul>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-solid fa-star"></i></li>
+                                        <li><i
+                                                class="fa-regular fa-star"></i></li>
+                                    </ul>
+                                </div>
+                                <p class="cabin_review">82 reviews</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="insprition">
+            <div class="container">
+                <div class="cabin_heading">
+                    <h2>Inspiration for your next getaway</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="cabin_des">
+                    <p class="inspri">We’ve curated some amazing experiences to
+                        help you find your next getaway.</p>
+
+                    <a class="all_inspri" href>View all experiences</a>
+                </div>
+
+                <div class="cabins">
+                    <div class="cabin_card">
+                        <div class="cabin_img">
+                            <img src="images/nature.jpg" alt>
+                        </div>
+
+                        <div class="inspri_cnt">
+
+                            <p class="info_inspri">For those who love</p>
+
+                            <h2 class="getaway">To Explore nature</h2>
+
+                            <p>Discover some of the most beautiful scenery –
+                                from the wonders of Snowdonia to the famous
+                                beauty of the Scottish Highlands.</p>
+                        </div>
+                    </div>
+
+                    <div class="cabin_card">
+                        <div class="cabin_img">
+                            <img src="images/relax.jpg" alt>
+                        </div>
+
+                        <div class="inspri_cnt">
+
+                            <p class="info_inspri">For those who want</p>
+
+                            <h2 class="getaway">To Relax, rest & re-set</h2>
+
+                            <p>Experience mind and body connection through
+                                breathing exercises and relaxation with our Yoga
+                                inspired get away for you and the family. </p>
+
+                        </div>
+                    </div>
+
+                    <div class="cabin_card">
+                        <div class="cabin_img">
+                            <img src="images/friend.jpg" alt>
+                        </div>
+
+                        <div class="inspri_cnt">
+
+                            <p class="info_inspri">For those who have</p>
+
+                            <h2 class="getaway">Four-legged friends</h2>
+
+                            <p>When going on holiday nobody wants to put their
+                                dog in a kennel. So, lets keep the family
+                                together with our pet friendly cabins.</p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="wonderful">
+            <div class="container">
+                <div class="wonderful_cnt">
+                    <div class="space"></div>
+                    <div class="truly">
+                        <h2>A truly wonderful experience</h2>
+                        <p>Brilliant for anyone looking to get away from the
+                            hustle and bustle of city life or detox from their
+                            tech for a few days. I could have stayed another
+                            week!</p>
+                        <p>They really have thought about everything here down
+                            to the finest details.</p>
+
+                        <div class="wanderful_review">
+                            <ul>
+                                <li><i
+                                        class="fa-solid fa-star"></i></li>
+                                <li><i
+                                        class="fa-solid fa-star"></i></li>
+                                <li><i
+                                        class="fa-solid fa-star"></i></li>
+                                <li><i
+                                        class="fa-solid fa-star"></i></li>
+                                <li><i
+                                        class="fa-solid fa-star"></i> 1 Jan 2023
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="unwind">
+            <div class="container">
+                <div class="unwind_cnt">
+                    <div class="unwind_description">
+                        <h2>Get ready to unwind</h2>
+                        <div class="underline"></div>
+
+                        <p>A cabin getaway can be a wonderful way to relax and
+                            reconnect with nature. Many cabin rentals are
+                            located in beautiful, secluded areas, surrounded by
+                            trees and other natural beauty.</p>
+
+                        <p>A cabin getaway can be a wonderful way to escape the
+                            hustle and bustle of daily life and reconnect with
+                            nature.</p>
+
+                        <a href>Learn more</a>
+                    </div>
+                    <div class="unwind_video">
+                        <video width="615" height="375" controls>
+                            <source src="movie.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="catch_all">
+            <div class="container">
+                <div class="sprit">
+                    <div class="sprit_cnt">
+                        <h2>Nourish the mind, body, <br>
+                            and spirit</h2>
+
+                        <p class="sprit_text">Many people find that the
+                            combination of being in
+                            a peaceful natural <br>
+                            setting and engaging in
+                            activities that nourish the mind, body, and
+                            spirit <br>
+                            leave them feeling rejuvenated and
+                            refreshed.</p>
+                        <a href>Find avilable cabins</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="asked_question">
+            <div class="container">
+                <div class="questions">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+
+                <div class="questions_and_answers">
+                    <div class="question">
+                        <h3>1. About Unwind Cabins</h3>
+                        <p>• How long have you been in business?</p>
+                        <p>• Why did you start this journey?</p>
+                    </div>
+                    <div class="answer">
+                        <p class="answer_text">About our cabins</p>
+
+                        <div class="icon">
+                            <a href><i
+                                    class="fa-solid fa-circle-chevron-right"></i></a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="questions_and_answers">
+                    <div class="question">
+                        <h3>2. Tell me more about the cabin</h3>
+                        <p>• What do I need to bring?</p>
+                        <p>• What amenities are provided?</p>
+                    </div>
+                    <div class="answer">
+                        <p class="answer_text">Tell me more about the cabin</p>
+
+                        <div class="icon">
+                            <a href><i
+                                    class="fa-solid fa-circle-chevron-right"></i></a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="questions_and_answers">
+                    <div class="question">
+                        <h3>3. Pets, family & friends</h3>
+                        <p>• Please tell me I can bring my dog</p>
+                        <p>• How many people do you cabins sleep?</p>
+                    </div>
+                    <div class="answer">
+                        <p class="answer_text">Pets, family & friends</p>
+
+                        <div class="icon">
+                            <a href><i
+                                    class="fa-solid fa-circle-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="container">
+                <div class="footer_content">
+                    <div class="footer_logo">
+                        <h1>Escape from endless <br>
+                            Zoom calls</h1>
+
+                        <p>Discover the wonders of spending time offline and
+                            away from the office <br>
+                            with our 3 day weekend getaway
+                            cabin retreats.</p>
+                    </div>
+
+                    <div class="footer_getwat_btn">
+                        <a href="#" class="btn">Find the perfect getaway</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="footer_menu">
+            <div class="container">
+                <div class="footer_menu_content">
+                    <div class="menues">
+                        <h3>About us</h3>
+                        <ul>
+                            <li><a href="#">Our story</a></li>
+                            <li><a href="#">Why us</a></li>
+                            <li><a href="#">How it works</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menues">
+                        <h3>Our cabins</h3>
+                        <ul>
+                            <li><a href="#">North of London</a></li>
+                            <li><a href="#">Golden Hideaway</a></li>
+                            <li><a href="#">Oak Treehouse</a></li>
+                            <li><a href="#">Acacia Retreat</a></li>
+                            <li><a href="#">Blue Lagoon</a></li>
+                        </ul>
+
+                        <ul class="second_menu">
+                            <li><a href="#">South of London</a></li>
+                            <li><a href="#">Lavender Retreat</a></li>
+                            <li><a href="#">Butterfly Treehouse</a></li>
+                            <li><a href="#">Acacia Retreat</a></li>
+                            <li><a href="#">Mahogany Hideaway</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menues">
+                        <h3>Get inspired</h3>
+                        <ul>
+                            <li><a href="#">North of London</a></li>
+                            <li><a href="#">Golden Hideaway</a></li>
+                            <li><a href="#">Oak Treehouse</a></li>
+                            <li><a href="#">Acacia Retreat</a></li>
+                            <li><a href="#">Blue Lagoon</a></li>
+                        </ul>
+
+                        <ul class="second_menu">
+                            <li><a href="#">South of London</a></li>
+                            <li><a href="#">Lavender Retreat</a></li>
+                            <li><a href="#">Butterfly Treehouse</a></li>
+                            <li><a href="#">Acacia Retreat</a></li>
+                            <li><a href="#">Mahogany Hideaway</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menues">
+                        <h3></h3>
+                        <ul>
+                            <li><a href="#">North of London</a></li>
+                            <li><a href="#">Golden Hideaway</a></li>
+                            <li><a href="#">Oak Treehouse</a></li>
+                            <li><a href="#">Acacia Retreat</a></li>
+                            <li><a href="#">Blue Lagoon</a></li>
+                        </ul>
+
+                        <ul class="second_menu">
+                            <li><a href="#">South of London</a></li>
+                            <li><a href="#">Lavender Retreat</a></li>
+                            <li><a href="#">Butterfly Treehouse</a></li>
+                            <li><a href="#">Acacia Retreat</a></li>
+                            <li><a href="#">Mahogany Hideaway</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="menues">
+                        <h3>Support</h3>
+                        <ul>
+                            <li><a href="#">Help</a></li>
+                            <li><a href="#">Contact us</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Complaints Policy</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="newsletter">
+                    <div class="news_cnt">
+                        <h3>Sign up to our Newsletter</h3>
+                        <p>For a weekly curated collection of 3 things you can
+                            watch, read or listen to switch off from the busy
+                            everyday.</p>
+                    </div>
+
+                    <div class="form">
+                        <form>
+                            <input type="email"
+                                placeholder="Enter your email address" required>
+                            <button type="submit">Join the mailing list</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="footer_underline"></div>
+
+                <div class="web_info">
+                    
+
+                    <div class="footer_logo">
+                        <h2>UNWIND<span>CABINS</span></h2>
+                    </div>
+                    <p class="copyright">© 2023 UnwindCabins</p>
+
+                        <ul class="footer_social">
+                            <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                        </ul>
+                </div>
+            </div>
+        </body>
+    </html>
