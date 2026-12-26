@@ -1046,13 +1046,9 @@
     display: none;
   }
 
-  /* Spirit CTA Banner: keep heading + action button */
-  .sprit_text {
+  /* Hide Spirit CTA Banner ("Nourish the mind, body, and spirit") on mobile */
+  .catch_all {
     display: none;
-  }
-
-  .sprit_cnt h2 {
-    margin-bottom: 24px;
   }
 
   /* FAQ: show group titles + clickable links without preview bullet lines */
@@ -1064,29 +1060,9 @@
     margin-bottom: 0;
   }
 
-  /* Footer Banner: keep heading + action button */
+  /* Hide footer CTA banner ("Escape from endless Zoom calls") on mobile */
   footer {
-    padding: 36px 0;
-  }
-
-  .footer_content {
-    text-align: center;
-  }
-
-  footer .footer_logo p {
     display: none;
-  }
-
-  .footer_getwat_btn {
-    margin-top: 20px;
-  }
-
-  .footer_getwat_btn a {
-    display: block;
-    width: 100%;
-    text-align: center;
-    padding: 12px 16px;
-    font-size: 0.85rem;
   }
 
   /* Footer Menus: balanced 2x2 grid (hide duplicate sublists & untitled extra column) */
