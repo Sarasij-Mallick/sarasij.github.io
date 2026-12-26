@@ -31,18 +31,21 @@ header {
 .logo {
   flex: 0 0 auto;
   color: var(--success-color);
+  white-space: nowrap;
 }
 
 .logo h1 {
   margin: 0;
   font-family: var(--primary-font-family);
-  font-size: 1.5rem;
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
   font-weight: 700;
   letter-spacing: 0.02em;
+  line-height: 1;
+  white-space: nowrap;
 }
 
-.logo h1::after {
-  content: "Tiny Cabin";
+.logo h1 span {
+  color: inherit;
 }
 
 .menu {
